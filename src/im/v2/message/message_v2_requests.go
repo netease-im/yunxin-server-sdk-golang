@@ -178,6 +178,8 @@ type BatchSendP2PMessageRequestV2 struct {
 	MessageConfig     *MessageConfig  `json:"message_config,omitempty"`      // 消息配置
 	PushConfig        *PushConfig     `json:"push_config,omitempty"`         // 推送配置
 	AntispamConfig    *AntispamConfig `json:"antispam_config,omitempty"`     // 反垃圾配置
+	SenderNoSense     *bool           `json:"sender_no_sense,omitempty"`     // 发送者是否无感知
+	ReceiverNoSense   *bool           `json:"receiver_no_sense,omitempty"`   // 接收者是否无感知
 	NeedMessageDetail *bool           `json:"need_message_detail,omitempty"` // 是否需要消息详情
 }
 
